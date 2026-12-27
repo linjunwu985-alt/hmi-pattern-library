@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="320" viewBox="0 0 660 320">
+<defs>
+<linearGradient id="sky" x1=".25" y1="0" x2=".8" y2="1"><stop stop-color="#152039"/><stop offset=".34" stop-color="#344e79"/><stop offset=".66" stop-color="#629dd2"/><stop offset="1" stop-color="#b2eaff"/></linearGradient>
+<linearGradient id="metal" x2=".22" y2="1"><stop stop-color="#fdfefe"/><stop offset=".18" stop-color="#8391aa"/><stop offset=".41" stop-color="#e1e7f3"/><stop offset=".97" stop-color="#647189"/><stop offset="1" stop-color="#adb5c4"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#13243c" stop-opacity="0"/><stop offset=".84" stop-color="#08142b"/></linearGradient>
+<linearGradient id="mount" x1=".1" y1="0" x2=".66" y2=".8"><stop stop-color="#91d3ff"/><stop offset=".5" stop-color="#487baa"/><stop offset="1" stop-color="#182949"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="#fffde0"/><stop offset=".38" stop-color="#ffe1c1" stop-opacity=".78"/><stop offset="1" stop-color="#ecc7ea" stop-opacity="0"/></radialGradient>
+<linearGradient id="road" x2=".2" y2="1"><stop stop-color="#faf5e9"/><stop offset=".25" stop-color="#89d5ff"/><stop offset="1" stop-color="#156bfd"/></linearGradient>
+<clipPath id="mask"><rect x="14" y="14" width="632" height="288" rx="35"/></clipPath>
+</defs>
+<rect x="2" y="3" width="656" height="314" fill="url(#metal)" rx="46"/>
+<rect x="5" y="5" width="650" height="306" rx="43" fill="#0c111c" stroke="#25324c" stroke-width="2"/>
+<g clip-path="url(#mask)">
+<rect width="660" height="305" fill="url(#sky)"/>
+<ellipse cx="353" cy="177" rx="353" ry="134" fill="url(#sun)"/>
+<circle cx="365" cy="160" r="16" fill="#fff3db"/>
+<path d="M0 111 Q90 70 231 158 L251 152 L297 170 L330 164 L356 173 L410 143 L423 145 L501 103 L531 107 L626 52 L680 47V310H0" fill="#5185b1" opacity=".56"/>
+<path d="M0 81 Q90 177 171 144 Q227 131 337 183 Q382 166 429 156 T537 123 L594 103 L666 73 V311 H0" fill="url(#mount)"/>
+<path d="M0 156 Q104 139 189 171 T389 185 Q470 182 518 161 T670 112V320H0" fill="#2b5282"/>
+<path d="M0 140 Q113 205 263 189 T531 184 Q603 180 660 134 V330H0" fill="#1d3655"/>
+<path d="M0 89H660V320H0" fill="url(#shade)"/>
+<path d="M326 181 C457 182 273 195 349 200 Q420 204 479 251 L161 251 Q244 210 324 203 C236 195 439 184 326 181" fill="#c2e5ff" opacity=".15"/>
+<path d="M326 181 C455 182 260 195 342 201 Q403 205 449 251 H193 Q241 214 328 203 C248 194 444 184 326 181" fill="#162744" stroke="#b8d5ed" stroke-width="1.6"/>
+<path d="M326 181 C453 182 255 195 339 201 Q375 207 375 250 H252 Q264 216 333 203 C254 195 448 184 326 181" fill="url(#road)"/>
+<g transform="translate(318,224)"><ellipse cy="8" rx="27" ry="9" fill="#082348" opacity=".66"/><path d="M-22 2l2-10 6-9h28l6 9 2 10v11h-44Z" fill="#dce6f4" stroke="#526b91"/><path d="M-17-7l5-8h24l5 8Z" fill="#1f3351"/><rect x="-21" y="-3" width="42" height="5" rx="2" fill="#2a364b"/><path d="M-21-1h12M9-1h12" stroke="#ff4247" stroke-width="3"/><path d="M-20 10h40" stroke="#334863" stroke-width="4"/></g>
+<rect y="250" width="660" height="55" fill="#0a1429"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#fff">
+<text x="52" y="55" font-size="15" font-weight="500">9:41</text><text x="590" y="55" font-size="15" text-anchor="end">23°</text>
+<text x="55" y="143" font-size="88" font-weight="500" letter-spacing="-4">86</text><text x="62" y="171" font-size="15" fill="#e7f3ff">km/h</text>
+<path d="M453 121v-11q0-9 9-9h24m-12-12 12 12-12 12" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="503" y="114" font-size="29" font-weight="600">800 m</text><text x="503" y="141" font-size="16">滨海大道</text>
+<text x="54" y="281" font-size="16" fill="#939eb5" letter-spacing="6">P R N</text><text x="139" y="281" font-size="17" font-weight="600">D</text>
+<text x="326" y="281" text-anchor="middle" font-size="15">舒适模式</text>
+<text x="582" y="281" font-size="16" text-anchor="end">326 km</text>
+<rect x="593" y="269" width="26" height="13" rx="3" stroke="#bcddf5" fill="none"/><rect x="595" y="271" width="18" height="9" rx="1.5" fill="#65ecac"/>
+</g></g></svg>
